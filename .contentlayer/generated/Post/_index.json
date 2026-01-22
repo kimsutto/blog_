@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Hello MDX",
+    "date": "2026-01-22T00:00:00.000Z",
+    "description": "Next.js App Router + MDX 시작",
+    "tags": [
+      "nextjs",
+      "mdx"
+    ],
+    "draft": false,
+    "body": {
+      "raw": "\n# Hello\n\nMDX 글이 잘 뜨는지 테스트!\n",
+      "code": "var Component=(()=>{var h=Object.create;var s=Object.defineProperty;var m=Object.getOwnPropertyDescriptor;var p=Object.getOwnPropertyNames;var f=Object.getPrototypeOf,u=Object.prototype.hasOwnProperty;var j=(t,e)=>()=>(e||t((e={exports:{}}).exports,e),e.exports),_=(t,e)=>{for(var o in e)s(t,o,{get:e[o],enumerable:!0})},l=(t,e,o,a)=>{if(e&&typeof e==\"object\"||typeof e==\"function\")for(let r of p(e))!u.call(t,r)&&r!==o&&s(t,r,{get:()=>e[r],enumerable:!(a=m(e,r))||a.enumerable});return t};var M=(t,e,o)=>(o=t!=null?h(f(t)):{},l(e||!t||!t.__esModule?s(o,\"default\",{value:t,enumerable:!0}):o,t)),D=t=>l(s({},\"__esModule\",{value:!0}),t);var i=j((F,c)=>{c.exports=_jsx_runtime});var g={};_(g,{default:()=>x,frontmatter:()=>X});var n=M(i()),X={title:\"Hello MDX\",date:\"2026-01-22\",description:\"Next.js App Router + MDX \\uC2DC\\uC791\",tags:[\"nextjs\",\"mdx\"],draft:!1};function d(t){let e={a:\"a\",h1:\"h1\",p:\"p\",...t.components};return(0,n.jsxs)(n.Fragment,{children:[(0,n.jsx)(e.h1,{id:\"hello\",children:(0,n.jsx)(e.a,{href:\"#hello\",children:\"Hello\"})}),`\n`,(0,n.jsx)(e.p,{children:\"MDX \\uAE00\\uC774 \\uC798 \\uB728\\uB294\\uC9C0 \\uD14C\\uC2A4\\uD2B8!\"})]})}function x(t={}){let{wrapper:e}=t.components||{};return e?(0,n.jsx)(e,{...t,children:(0,n.jsx)(d,{...t})}):d(t)}return D(g);})();\n;return Component;"
+    },
+    "_id": "posts/hello.mdx",
+    "_raw": {
+      "sourceFilePath": "posts/hello.mdx",
+      "sourceFileName": "hello.mdx",
+      "sourceFileDir": "posts",
+      "contentType": "mdx",
+      "flattenedPath": "posts/hello"
+    },
+    "type": "Post",
+    "slug": "hello",
+    "url": "/blog/hello"
+  }
+]
